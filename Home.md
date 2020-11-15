@@ -1,17 +1,28 @@
-# Làm shop bán laptop
-## 1.	Mục tiêu: Xây dựng 1 website bán laptop.
+# Xây dựng website bán laptop.
 
-## 2.	Đối tượng truy cập: người dùng có tài khoản hoặc khách vãng lai.
-
-## 3.	Yêu cầu Database:
-### a.	Danh mục sản phẩm: ID, Tên danh mục, tiêu đề, mô tả, hình minh họa.
-### b.	Sản phẩm: ID, id danh mục cha, tên sản phẩm, hình minh họa, tiêu đề, giá bán, số lượng, mô tả chi tiết, trạng thái.
-### c.	Đơn hàng: ID, id sản phẩm + số lượng sản phẩm, id user, tổng tiền thanh toán, tổng sản phẩm, ghi chú khách hàng, trạng thái.
-
-## 4.	Yêu cầu về hiển thị:
-### a.	Menu: Hiển thị danh mục sản phẩm.
-### b.	Banner: Hiển thị các chương trình khuyến mại.
-### c.	Form tìm kiếm và lọc: Khách hàng nhập từ khóa cần tìm kiếm hoặc chọn lọc theo giá bán.
-### d.	Sản phẩm: Hiển  thị tên, ảnh mô tả, giá và tiêu đề. Nếu khách hàng bấm vào sản phẩm thì điều hướng đến trang chi tiết sản phẩm.
-
-
+## Trang web:
+## 	- Danh sách sản phẩm:
+## 		+ Tên mẫu laptop
+## 		+ Hãng sản xuất
+## 		+ Giá bán
+## 		+ Ảnh
+## 		+ Mô tả sản phẩm
+## 		+ Tìm kiếm:
+## 			* Theo hãng sản xuất
+## 			* Theo giá bán
+## 		+ Phân trang
+## 		+ Sắp xếp giá bán tăng dần, giảm dần
+## 	- Giỏ hàng:
+## 		+ Danh sách các sản phẩm mà khách hàng đã thêm vào giỏ hàng:
+## 			* Tên mẫu laptop
+## 			* Số lượng ( cho phép người dùng thêm, bớt sản phẩm )
+## 			* Thành tiền ( cập nhật khi giỏ hàng có sự thay đổi )
+## 		+ Form nhập thông tin người nhận
+## 			* Tên người nhận
+## 			* Số điện thoại
+## 			* Email
+## 			* Địa chỉ:
+## 				Chọn tỉnh,thành phố/huyện/xã,phường
+## 				Nhập địa chỉ chi tiết 
+## 			* Đơn vị vận chuyển
+## 		->Lưu form thông tin khách hàng vào hệ thống
