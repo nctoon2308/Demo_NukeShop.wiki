@@ -8,11 +8,11 @@
 		+ Giá bán
 		+ Ảnh
 		+ Mô tả sản phẩm
+                + Phân trang
+	        + Sắp xếp giá bán tăng dần, giảm dần
 	c. Tìm kiếm:
 		+ Theo hãng sản xuất
 		+ Theo giá bán
-	d. Phân trang
-	e. Sắp xếp giá bán tăng dần, giảm dần
 	f. Giỏ hàng:
 		+ Danh sách các sản phẩm mà khách hàng đã thêm vào giỏ hàng:
 			* Tên mẫu laptop
@@ -23,7 +23,7 @@
 			* Số điện thoại
 			* Email
 			* Địa chỉ:
-				Chọn tỉnh,thành phố/huyện/xã,phường
+				Chọn tỉnh,thành phố/quận, huyện/xã,phường
 				Nhập địa chỉ chi tiết 
 		
 ### 2. Backend:
