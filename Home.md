@@ -23,7 +23,7 @@ Trang web:
 			* Số điện thoại
 			* Email
 			* Địa chỉ:
-				Chọn tỉnh,thành phố/huyện/xã,phường
+				Chọn tỉnh,thành phố/quận, huyện/xã,phường
 				Nhập địa chỉ chi tiết 
 			* Đơn vị vận chuyển
 		->Lưu form thông tin khách hàng vào hệ thống`
