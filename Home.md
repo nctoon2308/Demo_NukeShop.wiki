@@ -2,7 +2,7 @@
 
 Trang web:
 
-	`- Danh sách sản phẩm:
+	- Danh sách sản phẩm:
 		+ Tên mẫu laptop
 		+ Hãng sản xuất
 		+ Giá bán
@@ -26,7 +26,7 @@ Trang web:
 				Chọn tỉnh,thành phố/quận, huyện/xã,phường
 				Nhập địa chỉ chi tiết 
 			* Đơn vị vận chuyển
-		->Lưu form thông tin khách hàng vào hệ thống`
+		->Lưu form thông tin khách hàng vào hệ thống
 
 CSDL:
 
